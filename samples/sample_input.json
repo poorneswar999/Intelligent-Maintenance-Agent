@@ -1,0 +1,7 @@
+[
+  {"complaint": "Motor wiring is damaged."},
+  {"complaint": "Conveyor belt is making unusual noises."},
+  {"complaint": "Temperature sensor is not responding."},
+  {"complaint": "Machine has stopped due to overheating."},
+  {"complaint": "Something is wrong with the machine."}
+]
